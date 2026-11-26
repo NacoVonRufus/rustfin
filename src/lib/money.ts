@@ -108,12 +108,14 @@ const eurCompact = new Intl.NumberFormat("fr-FR", {
   style: "currency",
   currency: "EUR",
   notation: "compact",
+  minimumFractionDigits: 0, // explicit: engines disagree on the default with compact currency
   maximumFractionDigits: 1,
 });
 const eurCompactSigned = new Intl.NumberFormat("fr-FR", {
   style: "currency",
   currency: "EUR",
   notation: "compact",
+  minimumFractionDigits: 0, // explicit: engines disagree on the default with compact currency
   maximumFractionDigits: 1,
   signDisplay: "exceptZero",
 });
